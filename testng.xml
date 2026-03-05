@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd"><suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" name="C:/Users/Jyotishna/IdeaProjects/InternetHerokuApp/src/test/java/testCases/testLogin.java">
+        <parameter name="fullFilePath" value="C:\Users\Jyotishna\Downloads\AgenticAi.txt"/>
+        <classes>
+            <class name="testCases.testLogin">
+    <methods>
+        <include name="login"/>
+<!--        <include name="click_link"/>-->
+<!--        <include name="tipclick"/>-->
+        <include name="handleNestedWindows"/>
+        <include name="fileupload"/>
+    </methods>
+</class>
+</classes>
+</test>
+</suite>
